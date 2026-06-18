@@ -1,0 +1,506 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    padding: 15px;
+}
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.header-principal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #ffffff;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .08);
+
+    margin-bottom: 20px;
+}
+
+.header-izquierda h1 {
+    margin-bottom: 8px;
+}
+
+.header-izquierda p {
+    color: #666;
+}
+
+.header-derecha {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+/* =====================================================
+   USUARIO
+===================================================== */
+
+#usuarioActivo {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+/* =====================================================
+   LOGOUT
+===================================================== */
+
+.btn-logout {
+    padding: 10px 15px;
+
+    background-color: #dc2626;
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.btn-logout:hover {
+    background-color: #b91c1c;
+}
+
+/* =====================================================
+   CONTENEDOR PRINCIPAL
+===================================================== */
+
+.contenedor {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 2fr 1fr;
+}
+
+/* =====================================================
+   TARJETAS
+===================================================== */
+
+.catalogo,
+.carrito {
+    background: white;
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .08);
+}
+
+.catalogo h2,
+.carrito h2 {
+    margin-bottom: 15px;
+}
+
+/* =====================================================
+   PRODUCTOS
+===================================================== */
+
+.productos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(200px, 1fr));
+
+    gap: 15px;
+}
+
+.producto {
+
+    border: 1px solid #ddd;
+
+    border-radius: 12px;
+
+    padding: 15px;
+
+    text-align: center;
+
+    transition: .3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+}
+
+.producto h3 {
+    margin: 10px 0;
+}
+
+.producto p {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.producto button {
+    width: 100%;
+
+    padding: 10px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background: #2563eb;
+    color: white;
+
+    cursor: pointer;
+}
+
+.producto button:hover {
+    background: #1e40af;
+}
+
+/* =====================================================
+   IMÁGENES PRODUCTOS
+===================================================== */
+
+.producto-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.producto-imagen img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+}
+
+/* =====================================================
+   CARRITO
+===================================================== */
+
+.item-carrito {
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0;
+}
+
+.item-carrito:last-child {
+    border-bottom: none;
+}
+
+.carrito-producto {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.carrito-imagen {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+/* =====================================================
+   CANTIDADES
+===================================================== */
+
+.control-cantidad {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    margin: 10px 0;
+}
+
+.btn-cantidad {
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background-color: #2563eb;
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.btn-cantidad:hover {
+    background-color: #1e40af;
+}
+
+.cantidad {
+    font-size: 18px;
+    font-weight: bold;
+    min-width: 25px;
+    text-align: center;
+}
+
+/* =====================================================
+   ELIMINAR
+===================================================== */
+
+.item-carrito button:not(.btn-cantidad) {
+
+    background-color: #dc2626;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    padding: 8px 12px;
+
+    cursor: pointer;
+}
+
+.item-carrito button:not(.btn-cantidad):hover {
+    background-color: #b91c1c;
+}
+
+/* =====================================================
+   DESCUENTO
+===================================================== */
+
+.codigo-section {
+    margin-top: 20px;
+}
+
+.codigo-section input {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-bottom: 10px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+}
+
+.codigo-section button {
+
+    width: 100%;
+
+    padding: 10px;
+
+    background-color: #059669;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+.codigo-section button:hover {
+    background-color: #047857;
+}
+
+#mensajeCodigo {
+    margin-top: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* =====================================================
+   RESUMEN
+===================================================== */
+
+.resumen {
+    margin-top: 20px;
+}
+
+.resumen p {
+
+    display: flex;
+    justify-content: space-between;
+
+    margin-bottom: 10px;
+}
+
+.resumen h3 {
+
+    display: flex;
+    justify-content: space-between;
+
+    margin-top: 15px;
+
+    font-size: 20px;
+}
+
+/* =====================================================
+   BOTÓN PEDIDO
+===================================================== */
+
+.btn-pedido {
+
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    background-color: #7c3aed;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+.btn-pedido:hover {
+    background-color: #6d28d9;
+}
+
+.btn-pedido:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+}
+
+/* =====================================================
+   LOGIN
+===================================================== */
+
+.login-container {
+
+    max-width: 380px;
+
+    margin: 80px auto;
+
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.1);
+
+    text-align: center;
+}
+
+.login-container h2 {
+    margin-bottom: 20px;
+}
+
+.login-container input {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-bottom: 12px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 6px;
+}
+
+.login-container button {
+
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background-color: #1e40af;
+}
+
+#mensajeLogin {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 768px) {
+
+    .header-principal {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .header-derecha {
+        align-items: center;
+    }
+
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    .producto-imagen img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .carrito-imagen {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+.footer {
+
+    width: 100vw;
+
+    position: relative;
+
+    left: 50%;
+    right: 50%;
+
+    margin-left: -50vw;
+    margin-right: -50vw;
+
+    margin-top: 20px;
+
+    padding: 25px;
+
+    background-color: #1f2937;
+
+    color: white;
+
+    text-align: center;
+}

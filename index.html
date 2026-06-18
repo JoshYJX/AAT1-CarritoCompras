@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+<header class="header-principal">
+
+    <div class="header-izquierda">
+        <h1>🛒 Carrito de Compras</h1>
+        <p>Tienda Virtual</p>
+    </div>
+
+    <div class="header-derecha">
+        <p id="usuarioActivo"></p>
+
+        <button id="btnLogout" class="btn-logout">
+            Cerrar sesión
+        </button>
+    </div>
+
+</header>
+
+    <main class="contenedor">
+
+        <section class="catalogo">
+            <h2>Productos</h2>
+            <div id="listaProductos" class="productos-grid"></div>
+        </section>
+
+        <aside class="carrito">
+            <h2>Tu carrito</h2>
+            <div id="itemsCarrito"></div>
+
+            <hr>
+
+            <div class="codigo-section">
+                <input type="text" id="codigoDescuento" placeholder="Código descuento">
+                <button id="btnAplicarCodigo">Aplicar</button>
+                <p id="mensajeCodigo"></p>
+            </div>
+
+            <div class="resumen">
+                <p>Subtotal: <span id="subtotal">Q0.00</span></p>
+                <p>Descuento: <span id="descuento">Q0.00</span></p>
+                <p>IVA: <span id="iva">Q0.00</span></p>
+                <h3>Total: <span id="total">Q0.00</span></h3>
+            </div>
+
+            <button id="btnPedido" class="btn-pedido">
+                Realizar Pedido
+            </button>
+        </aside>
+
+    </main>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- JS -->
+    <script src="js/main.js"></script>
+
+    <footer class="footer">
+
+    <p>
+        © 2026 Carrito de Compras |
+        Desarrollado por Yonatan Josué Xicay Suy
+    </p>
+
+    <p>
+        INTECAP
+    </p>
+
+</footer>
+</body>
+
+</html>
